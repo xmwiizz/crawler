@@ -53,5 +53,3 @@ Si tienes alguna duda o quieres mejorar esta herramienta, contáctame por Telegr
 -----
 
 > **Aviso Legal:** Esta herramienta fue creada exclusivamente para fines educativos y auditorías de seguridad ética. El uso de este script para actividades ilícitas es responsabilidad total del usuario.
-
-```
